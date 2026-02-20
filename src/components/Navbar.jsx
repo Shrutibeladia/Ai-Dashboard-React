@@ -1,8 +1,12 @@
-function Navbar(){
+import "./Navbar.css"
+
+function Navbar({username}){
+    
     return (
-     <nav>
-        <h2>Dashboard</h2>
-     </nav>
+        <div className="Navbar">
+            <h3>Dashboard</h3>
+            <p>Welcome, {username}</p>
+            </div>
     )
 }
 
