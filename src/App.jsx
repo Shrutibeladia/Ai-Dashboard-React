@@ -16,23 +16,27 @@ function App() {
   return (
     //“Enable page navigation in this app.”
     <BrowserRouter>  
-    <div className="app-layout">
+    <div className="flex">
       <Sidebar/>
-      <div className="main-content">
+      <div className="flex-1 bg-gray-100 min-h-screen">
         <Navbar username="Shruti"/>
 
         {/* This block holds all page routes. */}
-        <Routes>
+         <div className="p-8 max-w-6xl mx-auto">
+          <Routes>
           {/* URL "/" → show Home page */}
           <Route path="/" element = {<Home/>}/>
           <Route path="/tasks" element = {<Tasks/>}/>
           <Route path ="/notes" element = {<Notes/>}/>
           <Route path = "/analytics" element = {<Analytics/>}/>
         </Routes>
+         </div>
+        
       </div>
 
     </div>
     </BrowserRouter> 
+   
    )
 }
 
